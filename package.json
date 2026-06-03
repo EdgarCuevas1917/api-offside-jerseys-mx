@@ -1,0 +1,25 @@
+{
+  "name": "my_app_node",
+  "version": "1.0.0",
+  "description": "mi demo node app",
+  "keywords": [
+    "ES"
+  ],
+  "license": "ISC",
+  "author": "EdgarC",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "nodemon index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.6.2",
+    "nodemon": "^3.1.14"
+  }
+}
